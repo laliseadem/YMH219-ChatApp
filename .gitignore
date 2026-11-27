@@ -1,0 +1,17 @@
+# Derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Uygulamanın çalışırken ürettiği dosyalar
+history/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
