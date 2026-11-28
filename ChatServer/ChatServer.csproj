@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="..\ChatUi\*.cs" LinkBase="ChatUi" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\ChatShared\ChatShared.csproj" />
   </ItemGroup>
 
