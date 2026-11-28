@@ -65,5 +65,5 @@ dotnet run --project ChatClient
 3. Aynı ağdaki başka bir bilgisayardan bağlanmak için sunucu IP'sini girin ve Windows Güvenlik Duvarı'nda portu açın.
 
 ## Ekran görüntüleri
-![Sunucu](docs/server (2).png)
-![İstemci](docs/client (2).png)
+![Sunucu](docs/server(2).png)
+![İstemci](docs/client(2).png)
