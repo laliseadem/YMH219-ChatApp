@@ -67,3 +67,8 @@ dotnet run --project ChatClient
 ## Ekran görüntüleri
 ![Sunucu](docs/server.png)
 ![İstemci](docs/client.png)
+
+
+## Öğrenci
+**Ad Soyad:** _Lalise Adem Wado_  
+**Öğrenci No:** _240541610_
